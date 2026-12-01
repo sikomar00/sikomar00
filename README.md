@@ -25,6 +25,8 @@
 | 📖 **[OneTryEsEn](https://github.com/sikomar00/OneTryEsEn)** | 한 번 입력하면 영어·스페인어·한국어를 나란히! 스페인어 학습 사전 | 개인 · 2026.10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://onetryesen.vercel.app) |
 | 🧘 **[HiMedi](https://github.com/sikomar00/HiMedi)** | 지루한 명상을 AR 놀이로! 아이들을 위한 명상 앱<br>🏆 2023 XR 메이커톤 우수상 | 팀 5인 · 2023 | [![시연 영상](https://img.shields.io/badge/Demo_Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/f85FlpePHr0) |
 
+그 밖에 Udemy 강의 화면에 이중 자막·16배속·강의 일괄 정리를 더하는 Chrome 확장 **[Udemy 툴킷](https://github.com/sikomar00/udemy-toolkit-kr)** 을 [웹스토어](https://chromewebstore.google.com/detail/ckeooonobjmkdpdhijpphdhpploabmbl)에 공개해 운영하고 있습니다.
+
 > 웹 데모는 모두 가입 없이 바로 열립니다. 프로젝트마다 문제를 어떻게 정했고 무엇을 바꿨는지는 [포트폴리오](https://kim-portfolio-virid.vercel.app)에 근거 링크와 함께 정리했습니다.
 
 ### 🧭 일하는 방식
