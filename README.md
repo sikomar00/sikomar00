@@ -18,12 +18,12 @@
 
 | 프로젝트 | 한 줄 | 형태 | 직접 써 보기 |
 |---|---|---|:-:|
-| 🧩 **[Notidian](https://github.com/sikomar00/notidian)** | 노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [![Chrome 웹스토어](https://img.shields.io/badge/Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl) |
-| 📡 **[TechRadar](https://github.com/sikomar00/techradar-archive)** | 깔아 둔 AI 도구가 안전한지 한눈에 보는 서비스 | 팀 3인 · 2026.11 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://techradar-theta.vercel.app) |
-| 🏭 **[smart-factory](https://github.com/sf-patch-team/smart-factory)** | 패치 조치의 근거를 한곳에 남기는 앱 | 팀 3인 · 2026.10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://patchfactory.vercel.app) |
-| 📈 **[설비 예측<br>정비 대시보드](https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard)** | 7일 예측이 기준선과 같아서 과제를 바꿈 | 팀 3인<br>2026.09~10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://fpm-dashboard-three.vercel.app) |
-| 📖 **[OneTryEsEn](https://github.com/sikomar00/OneTryEsEn)** | 영어를 다리 삼아 스페인어를 배우는 한 줄 사전 | 개인 · 2026.10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://onetryesen.vercel.app) |
-| 🧘 **[HiMedi](https://github.com/sikomar00/HiMedi)** | 아이에게 지루한 명상을 AR 놀이로 바꾼 앱<br>🏆 2023 XR 메이커톤 우수상 | 팀 5인 · 2023 | [![시연 영상](https://img.shields.io/badge/Demo_Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/f85FlpePHr0) |
+| 🧩 **[Notidian](https://github.com/sikomar00/notidian)** | 노션 페이지·DB 사이의 관계를 한눈에! 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [![Chrome 웹스토어](https://img.shields.io/badge/Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl) |
+| 📡 **[TechRadar](https://github.com/sikomar00/techradar-archive)** | AI로 개발하는 사람들을 위한 기술·개념 감지 레이더 | 팀 3인 · 2026.11 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://techradar-theta.vercel.app) |
+| 🏭 **[smart-factory](https://github.com/sf-patch-team/smart-factory)** | 공장 설비 보안 패치, 진행하거나 미룬 이유까지 한곳에 기록하는 관리 앱 | 팀 3인 · 2026.10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://patchfactory.vercel.app) |
+| 📈 **[설비 예측<br>정비 대시보드](https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard)** | 센서 데이터로 오늘 고장 위험이 높은 공장 설비를 골라 주는 대시보드 | 팀 3인<br>2026.09~10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://fpm-dashboard-three.vercel.app) |
+| 📖 **[OneTryEsEn](https://github.com/sikomar00/OneTryEsEn)** | 한 번 입력하면 영어·스페인어·한국어를 나란히! 스페인어 학습 사전 | 개인 · 2026.10 | [![데모](https://img.shields.io/badge/Live_Demo-000000?logo=vercel&logoColor=white)](https://onetryesen.vercel.app) |
+| 🧘 **[HiMedi](https://github.com/sikomar00/HiMedi)** | 지루한 명상을 AR 놀이로! 아이들을 위한 명상 앱<br>🏆 2023 XR 메이커톤 우수상 | 팀 5인 · 2023 | [![시연 영상](https://img.shields.io/badge/Demo_Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/f85FlpePHr0) |
 
 > 웹 데모는 모두 가입 없이 바로 열립니다. 프로젝트마다 문제를 어떻게 정했고 무엇을 바꿨는지는 [포트폴리오](https://kim-portfolio-virid.vercel.app)에 근거 링크와 함께 정리했습니다.
 
